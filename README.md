@@ -1,71 +1,60 @@
-<h1 align="center">👋 Hi, I'm Abdelfattah Ashraf</h1>
+<h1 align="center">👋 Abdelfattah Ashraf</h1>
 
 <p align="center">
-  <b>AI Student · Data Analyst</b><br>
-  I turn raw data into dashboards, insights, and working software.
+  <b>AI Student &amp; Data Analyst</b><br>
+  I build data projects that don't stop at the notebook — dashboards, models, and shipped apps.
 </p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=abdelfattahaboud&label=Profile%20views&color=8a64a6&style=flat-square" alt="Profile views">
-  <img src="https://img.shields.io/badge/Data%20Science-Learning%20Journey-3776AB?logo=python&logoColor=white" alt="Learning Data Science">
-</p>
-
----
-
-## 🌱 About Me
-
-- 🎓 I'm currently learning **Data Science**
-- 💬 Ask me about **Data Analysis, Artificial Intelligence, and Front-End**
-- 🔨 I build end-to-end mini products: notebooks and dashboards, Streamlit apps, and desktop tools shipped as `.exe`
-- ⚡ Fun fact: **It's impossible to hum while holding your nose** 😂
-
-## 🚀 Featured Projects
-
-| Project | What it is |
-|---|---|
-| [🌙 Shutdown Timer](https://github.com/abdelfattahaboud/shutdown-timer) | A beautiful Windows countdown timer that shuts down your PC automatically — custom-drawn Tkinter UI + PyInstaller release |
-| [🔋 Battery Widget](https://github.com/abdelfattahaboud/battery-widget) | A floating widget showing live Bluetooth battery levels — pure Python stdlib, queries Windows via PowerShell |
-| [📸 Face Recognition Attendance](https://github.com/abdelfattahaboud/Face_Recognition_Attendance) | Real-time webcam attendance system with face encodings and a Firebase Realtime Database |
-| [📊 NTI Data Analysis](https://github.com/abdelfattahaboud/NTI-DataAnalysis) | Training portfolio: IMDb analysis in Excel, SkyLink churn in Power BI, a supermarket-wrangling capstone, and more |
-| [🎵 Music Recommendation System](https://github.com/abdelfattahaboud/music_recomendation_system) | Content-based song recommender (TF-IDF + cosine similarity) with a Streamlit GUI and Spotify artwork |
-| [📁 Portfolio Projects](https://github.com/abdelfattahaboud/PortfolioProjects) | SQL Server and Pandas practice — COVID exploration, Nashville Housing cleaning, and world-population EDA |
-
-## 🛠️ Tech Stack
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,pandas,mysql,js,html,css,bootstrap,git,linux,tensorflow,flutter,dart&perline=13" alt="Tech stack">
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Microsoft%20Excel-217346?logo=microsoft-excel&logoColor=white" alt="Microsoft Excel">
-  <img src="https://img.shields.io/badge/Power%20BI-F2C811?logo=powerbi&logoColor=black" alt="Power BI">
-  <img src="https://img.shields.io/badge/Tableau-E97627?logo=tableau&logoColor=white" alt="Tableau">
-  <img src="https://img.shields.io/badge/Jupyter-F37726?logo=jupyter&logoColor=white" alt="Jupyter">
-  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?logo=opencv&logoColor=white" alt="OpenCV">
-</p>
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=abdelfattahaboud&show_icons=true&locale=en&theme=default" alt="GitHub stats" height="160">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=abdelfattahaboud&show_icons=true&locale=en&layout=compact&theme=default" alt="Top languages" height="160">
-</p>
-
-## 🔗 Connect With Me
 
 <p align="center">
   <a href="https://linkedin.com/in/abdelfattahashraf80"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://twitter.com/abdelfattah_80"><img src="https://img.shields.io/badge/Twitter-1DA1F2?logo=twitter&logoColor=white" alt="Twitter"></a>
-  <a href="https://instagram.com/a.fattah_ashraf"><img src="https://img.shields.io/badge/Instagram-E4405F?logo=instagram&logoColor=white" alt="Instagram"></a>
-  <a href="https://fb.com/abdelfattahashraf80"><img src="https://img.shields.io/badge/Facebook-1877F2?logo=facebook&logoColor=white" alt="Facebook"></a>
-  <a href="https://discord.gg/aboud#1947"><img src="https://img.shields.io/badge/Discord-5865F2?logo=discord&logoColor=white" alt="Discord"></a>
   <a href="mailto:abdelfattahashraf80@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white" alt="Email"></a>
-</p>
-
-<p align="center">
-  📄 <a href="https://drive.google.com/file/d/13Ab35Oyp_5k6liDoIAduhFEl54RxU3J4/view?usp=drive_link"><b>My Resume</b></a>
+  <a href="https://drive.google.com/file/d/13Ab35Oyp_5k6liDoIAduhFEl54RxU3J4/view?usp=drive_link"><img src="https://img.shields.io/badge/Resume-8a64a6?logo=googledrive&logoColor=white" alt="Resume"></a>
 </p>
 
 ---
 
-<p align="center"><sub>✨ Thanks for visiting my profile — let's build something with data.</sub></p>
+## 🧭 What I Do
+
+My GitHub is one connected story: messy data in, decisions and software out.
+
+| 📊 Data Analysis & BI | 🤖 AI & Python Apps | 🖥️ Tools & Web |
+|---|---|---|
+| Excel, SQL, Pandas, Power BI, Tableau — cleaning data and turning it into dashboards people act on | Computer vision, NLP/text mining, and web scraping — models that run on real input | Desktop utilities packaged as `.exe`, Streamlit apps, and HTML/CSS/JS sites |
+
+## 🚀 Featured Projects
+
+| Project | What I built | Stack |
+|---|---|---|
+| [🌙 Shutdown Timer](https://github.com/abdelfattahaboud/shutdown-timer) | A Windows countdown timer with a fully custom-drawn gradient UI, a live draining ring, and quick presets — shipped as a single-file `.exe` | Python · Tkinter · Pillow · PyInstaller |
+| [🔋 Battery Widget](https://github.com/abdelfattahaboud/battery-widget) | A floating, always-on-top card showing Bluetooth battery levels, refreshed every minute from a background thread | Python · Tkinter · PowerShell/PnP |
+| [📸 Face Recognition Attendance](https://github.com/abdelfattahaboud/Face_Recognition_Attendance) | Webcam attendance: enrolled faces are encoded once, then matched live and logged to Firebase in real time — plus a separate MTCNN/Yale face-classification experiment | OpenCV · face_recognition · Firebase · Jupyter |
+| [📊 NTI Data Analysis](https://github.com/abdelfattahaboud/NTI-DataAnalysis) | Six training projects end-to-end: IMDb cleaning in Excel (3,588 → 3,239 rows), SkyLink telecom churn in Power BI, a CityMart supermarket-wrangling capstone, and a freelance marketing-performance analysis (145M impressions, 0.50% avg. CTR) | Excel · Power BI · Pandas · Jupyter |
+| [🎵 Music Recommendation System](https://github.com/abdelfattahaboud/music_recomendation_system) | Content-based song recommendations from lyrics — TF-IDF vectors ranked by cosine similarity, served in a Streamlit GUI with live Spotify artwork | Scikit-learn · NLTK · Streamlit · Spotify API |
+| [🎓 Udacity Business Analytics](https://github.com/abdelfattahaboud/Udacity) | Nanodegree projects: SQL over the Chinook music database (MPEG files = 84% of sales), NYSE financial forecasting in Excel, and US Census Tableau dashboards on poverty, income, and transport | SQL · Excel · Tableau |
+
+Also on here: an IBM stock-data web-scraping assignment ([webScrabing_model](https://github.com/abdelfattahaboud/webScrabing_model) — yfinance + BeautifulSoup + Plotly), a SQL/Pandas portfolio ([PortfolioProjects](https://github.com/abdelfattahaboud/PortfolioProjects)), a DataCamp PostgreSQL study ([Datacamp_platform](https://github.com/abdelfattahaboud/Datacamp_platform)), and my [personal portfolio website](https://github.com/abdelfattahaboud/personal.profile).
+
+## 🧰 Skills — Proven in the Repos Above
+
+| Skill | Where you'll find it |
+|---|---|
+| 🐍 Python · Pandas · Jupyter | CityMart capstone, Cars & Fuel-Econ notebooks, PortfolioProjects cleaning/EDA, Music training |
+| 🗄️ SQL | Chinook music-store analysis, COVID exploration & Nashville Housing cleaning (SQL Server), DataCamp PostgreSQL notebook |
+| 📈 Excel & Power BI | IMDb movie analysis, NYSE forecasting, SkyLink churn, Nova Commerce marketing dashboards |
+| 📊 Tableau | US Census poverty/income and transport dashboards |
+| 👁️ Computer Vision & Firebase | Face-recognition attendance system and its MTCNN experiment notebooks |
+| 🖥️ Desktop & Web Apps | Tkinter utilities shipped with PyInstaller; Streamlit GUI; HTML/CSS/JS portfolio site |
+| 🐧 Git · Linux · Bash | Where it all started — see `zero_day` and `alx-pre_course` |
+
+## 🌱 The Path So Far
+
+- **Day zero** — Linux, Git, and first shell scripts (`zero_day`, `alx-pre_course`)
+- **Data foundations** — Udacity Business Analytics Nanodegree, DataCamp, and systematic SQL/Pandas practice (`PortfolioProjects`)
+- **Applied analysis** — NTI training projects and a capstone, including a first freelance marketing analysis (`NTI-DataAnalysis`)
+- **Building software** — a Streamlit recommender, a real-time face-recognition system, and desktop apps released as ready-to-run executables
+
+---
+
+<p align="center">
+  📫 Reach me at <a href="mailto:abdelfattahashraf80@gmail.com"><b>abdelfattahashraf80@gmail.com</b></a> · <a href="https://linkedin.com/in/abdelfattahashraf80"><b>LinkedIn</b></a>
+</p>
