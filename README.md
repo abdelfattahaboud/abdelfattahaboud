@@ -1,7 +1,7 @@
-<h1 align="center">👋 Abdelfattah Ashraf</h1>
+<h1 align="center">👋 Abdelfattah Aboud</h1>
 
 <p align="center">
-  <b>AI Student &amp; Data Analyst</b><br>
+  <b>Data Engineer · AI Student</b><br>
   I build data projects that don't stop at the notebook — dashboards, models, and shipped apps.
 </p>
 
@@ -10,6 +10,8 @@
   <a href="mailto:abdelfattahashraf80@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white" alt="Email"></a>
   <a href="https://drive.google.com/file/d/13Ab35Oyp_5k6liDoIAduhFEl54RxU3J4/view?usp=drive_link"><img src="https://img.shields.io/badge/Resume-8a64a6?logo=googledrive&logoColor=white" alt="Resume"></a>
 </p>
+
+<p align="center">🌐 <a href="https://abdelfattahaboud.github.io/"><b>Visit my Interactive Animated Profile</b></a> — ETL pipeline playground &amp; projects explorer</p>
 
 ---
 
